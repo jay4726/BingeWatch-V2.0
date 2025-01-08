@@ -235,16 +235,23 @@
         margin: auto;
     }
 <<<<<<< HEAD
+<<<<<<< HEAD
     .search-box {
         display: none;
     }
 =======
 >>>>>>> 91cafb574b91f9cca247951b5f114aad06d82db7
 
+=======
+    .search-box {
+        display: none;
+    }
+>>>>>>> 51924d0f050729ab0840ea7464402329cfdcf144
 }
 
 @media (max-width:767px) {
 
+<<<<<<< HEAD
     .search-box {
         display: none;
     }
@@ -253,6 +260,10 @@
 
 =======
 >>>>>>> 91cafb574b91f9cca247951b5f114aad06d82db7
+=======
+ 
+
+>>>>>>> 51924d0f050729ab0840ea7464402329cfdcf144
     .seasons.accordion {
         --bs-accordion-btn-icon-width: 2.25rem;
     }
