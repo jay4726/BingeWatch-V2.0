@@ -234,14 +234,14 @@
         width: unset;
         margin: auto;
     }
-
+    .search-box {
+        display: none;
+    }
 }
 
 @media (max-width:767px) {
 
-    .search-box {
-        display: none;
-    }
+ 
 
     .seasons.accordion {
         --bs-accordion-btn-icon-width: 2.25rem;
